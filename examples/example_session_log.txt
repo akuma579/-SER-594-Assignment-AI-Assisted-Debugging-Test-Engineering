@@ -1,0 +1,36 @@
+Expected output for sample_run.py (against the CORRECT implementation).
+If your fixed ticketing_system.py does not produce output like this,
+something is still wrong.
+
+============================================================
+Ticketing System - Sample Session
+============================================================
+
+Current on-call for platform: alice
+
+Created INC-001 (severity=P1, assigned to=alice)
+Acknowledged by alice at 2026-01-01 09:08:00 (state=acknowledged)
+Resolved at 2026-01-01 10:45:00  (MTTR: 105 minutes)
+Closed at 2026-01-01 09:00:00
+
+============================================================
+Escalation Scenario
+============================================================
+
+Created INC-002 assigned to alice
+
+Escalations at 09:36: 1 event(s)
+  INC-002 -> bob at 2026-01-01 09:36:00
+
+============================================================
+Bulk CSV Import
+============================================================
+
+Imported 2 incidents (0 errors)
+
+============================================================
+Reporting
+============================================================
+MTTR (all):           105.0 minutes
+SLA compliance (all): 100.00%
+Active incidents:     3

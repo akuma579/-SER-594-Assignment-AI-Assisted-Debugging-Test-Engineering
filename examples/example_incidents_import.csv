@@ -1,0 +1,6 @@
+incident_id,team,severity,title
+INC-100,platform,P1,Elevated API latency
+INC-101,platform,P2,Slow dashboard queries
+INC-102, data , P0 ,ETL job failing
+INC-103,data,P3,"Report generator, minor issue"
+INC-104,data,P2,Cache invalidation delay
